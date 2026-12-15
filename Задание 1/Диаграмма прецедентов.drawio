@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Прецеденты" id="school">
+    <mxGraphModel dx="1794" dy="904" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame" parent="1" style="rounded=0;fillColor=none;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=15;whiteSpace=wrap;html=0;" value="Школа «Языковой портал»" vertex="1">
+          <mxGeometry height="761" width="815" x="177" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;fontSize=15;whiteSpace=wrap;html=0;" value="Клиент" vertex="1">
+          <mxGeometry height="90" width="54" x="58" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Выбрать курс" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="ec0" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Рассчитать стоимость" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="ec1" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Записаться на бесплатный урок" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="ec2" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Уточнить детали по телефону" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="ec3" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Оплатить курс" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="ec4" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Передать документ об оплате" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="ec5" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Получить уведомление" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="ec6" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Получить сертификат" vertex="1">
+          <mxGeometry height="65" width="328" x="211" y="691" as="geometry" />
+        </mxCell>
+        <mxCell id="ec7" edge="1" parent="1" source="c" style="endArrow=none;startArrow=none;exitY=0.4;exitX=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;fontSize=15;whiteSpace=wrap;html=0;" value="Менеджер" vertex="1">
+          <mxGeometry height="90" width="54" x="1057" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Обработать заявку" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="em0" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Связаться с клиентом" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="em1" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Проверить документ об оплате" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="em2" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Зачислить клиента на курс" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="em3" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Вести учёт слушателей" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="em4" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Вести списки групп" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="em5" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Сообщить по почте о переносе&#xa;или отмене занятия" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="em6" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m7" parent="1" style="ellipse;perimeter=ellipsePerimeter;fontSize=15;whiteSpace=wrap;html=0;" value="Выдать сертификат" vertex="1">
+          <mxGeometry height="65" width="328" x="630" y="691" as="geometry" />
+        </mxCell>
+        <mxCell id="em7" edge="1" parent="1" source="m" style="endArrow=none;startArrow=none;exitY=0.4;exitX=0;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;edgeStyle=none;" target="m7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

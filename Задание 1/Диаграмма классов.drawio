@@ -1,0 +1,316 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Диаграмма классов" id="school">
+    <mxGraphModel dx="2579" dy="1300" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;fontStyle=1;align=center;fontFamily=Arial;fontSize=15;html=0;" value="Языковой портал — диаграмма классов" vertex="1">
+          <mxGeometry height="36" width="600" x="400" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Клиент" vertex="1">
+          <mxGeometry height="184" width="290" x="95" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c00" parent="c0" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− ФИО: String&#xa;− телефон: String&#xa;− почта: String" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c01" parent="c0" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ податьЗаявку()&#xa;+ передатьДокумент()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Заявка" vertex="1">
+          <mxGeometry height="184" width="290" x="555" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="c1" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− дата: Date&#xa;− статус: String&#xa;− согласие: Boolean" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="c1" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ уточнитьДетали()&#xa;+ подтвердитьОплату()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Платёжный документ" vertex="1">
+          <mxGeometry height="184" width="290" x="1015" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="c2" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− номер: String&#xa;− дата: Date&#xa;− сумма: Decimal" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="c2" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ проверить()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Сертификат" vertex="1">
+          <mxGeometry height="184" width="290" x="95" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="c3" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− номер: String&#xa;− датаВыдачи: Date" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="c3" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ выдать()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Зачисление" vertex="1">
+          <mxGeometry height="184" width="290" x="555" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" parent="c4" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− дата: Date&#xa;− статус: String" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" parent="c4" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ зачислить()&#xa;+ завершитьОбучение()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Менеджер" vertex="1">
+          <mxGeometry height="184" width="290" x="1015" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" parent="c5" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− ФИО: String&#xa;− телефон: String" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" parent="c5" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ проверитьОплату()&#xa;+ вестиУчётСлушателей()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Курс" vertex="1">
+          <mxGeometry height="184" width="290" x="95" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" parent="c6" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− название: String&#xa;− описание: String&#xa;− стоимостьЗанятия: Decimal" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" parent="c6" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ рассчитатьСтоимость()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Группа" vertex="1">
+          <mxGeometry height="184" width="290" x="555" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="c70" parent="c7" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− название: String&#xa;− расписание: String" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c71" parent="c7" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ добавитьСлушателя()&#xa;+ получитьСписок()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="swimlane;startSize=36;horizontal=1;collapsible=0;fontStyle=1;align=center;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="Уведомление" vertex="1">
+          <mxGeometry height="184" width="290" x="1015" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="c80" parent="c8" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="− тема: String&#xa;− текст: String&#xa;− датаОтправки: Date" vertex="1">
+          <mxGeometry height="84" width="290" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="c81" parent="c8" style="align=left;spacingLeft=10;movable=0;resizable=0;connectable=0;rounded=0;fontFamily=Arial;fontSize=15;html=0;" value="+ отправитьПоПочте()" vertex="1">
+          <mxGeometry height="64" width="290" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="e01" edge="1" parent="1" source="c0" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e010" connectable="0" parent="e01" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e011" connectable="0" parent="e01" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="подаёт" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e012" connectable="0" parent="e01" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="c1" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e120" connectable="0" parent="e12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e121" connectable="0" parent="e12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="подтверждение" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e122" connectable="0" parent="e12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="c3" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e340" connectable="0" parent="e34" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e341" connectable="0" parent="e34" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="по итогам курса" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e342" connectable="0" parent="e34" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="c4" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e450" connectable="0" parent="e45" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e451" connectable="0" parent="e45" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="оформляет" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e452" connectable="0" parent="e45" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e67" edge="1" parent="1" source="c6" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e670" connectable="0" parent="e67" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e671" connectable="0" parent="e67" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="включает" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e672" connectable="0" parent="e67" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e78" edge="1" parent="1" source="c7" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="c8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e780" connectable="0" parent="e78" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e781" connectable="0" parent="e78" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="получает" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e782" connectable="0" parent="e78" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.77" as="geometry">
+            <mxPoint y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e03" edge="1" parent="1" source="c0" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e030" connectable="0" parent="e03" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e031" connectable="0" parent="e03" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="получает" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e032" connectable="0" parent="e03" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="c1" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e140" connectable="0" parent="e14" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e141" connectable="0" parent="e14" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="основание" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e142" connectable="0" parent="e14" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="c2" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e250" connectable="0" parent="e25" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e251" connectable="0" parent="e25" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="проверяет" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e252" connectable="0" parent="e25" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="c4" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e470" connectable="0" parent="e47" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e471" connectable="0" parent="e47" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="в группу" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e472" connectable="0" parent="e47" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e58" edge="1" parent="1" source="c5" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="c8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e580" connectable="0" parent="e58" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e581" connectable="0" parent="e58" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="отправляет" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e582" connectable="0" parent="e58" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.76" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="c1" style="endArrow=none;startArrow=none;edgeStyle=none;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="c6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="72" />
+              <mxPoint x="38" y="72" />
+              <mxPoint x="38" y="817" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e160" connectable="0" parent="e16" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.97" as="geometry">
+            <mxPoint x="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e161" connectable="0" parent="e16" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="выбранный курс" vertex="1">
+          <mxGeometry relative="1" x="-0.32" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e162" connectable="0" parent="e16" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;fontSize=14;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.966" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

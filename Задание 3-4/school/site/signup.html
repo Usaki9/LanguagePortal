@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись — Языковой портал</title>
+  <link rel="icon" href="img/abc.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="signup.js?v=2"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Языковой портал</a>
+    <nav><a href="index.html">Главная</a>
+      <a href="courses.html">Курсы</a>
+      <a href="signup.html" aria-current="page">Запись</a>
+      <a href="#contacts">Контакты</a></nav>
+  </header>
+  <main>
+    <section class="signup">
+      <div>
+        <h1>Запись на бесплатный урок</h1>
+        <p>Выбери курс и оставь контакты. Менеджер позвонит, чтобы согласовать время занятия.</p>
+      </div>
+      <form action="/signup" method="post">
+        <label>ФИО<input name="name" pattern="[А-Яа-яЁё ]*[А-Яа-яЁё][А-Яа-яЁё ]*" title="Только кириллица и пробелы" required maxlength="120" autocomplete="name" placeholder="Иванов Иван Иванович"></label>
+        <label>Телефон<input type="tel" inputmode="tel" name="phone" pattern="\+7\([0-9]{3}\)-[0-9]{3}-[0-9]{2}-[0-9]{2}" title="Введите 10 цифр после +7" required autocomplete="tel" value="+7(XXX)-XXX-XX-XX"></label>
+        <label>Электронная почта<input type="email" name="email" pattern="[^@ ]+@[^@ ]+\.[^@ .]+" required maxlength="254" autocomplete="email" placeholder="ivan@example.ru"></label>
+        <label>Курс
+          <select name="course" required>
+            <option value="">Выберите язык</option>
+            <option value="en">Английский язык</option>
+            <option value="zh">Китайский язык</option>
+            <option value="it">Итальянский язык</option>
+            <option value="es">Испанский язык</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" name="consent" required>Даю согласие на обработку персональных данных для записи на урок</label>
+        <button class="button">Записаться</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer id="contacts">
+    <img src="img/logo.png" alt="Языковой портал">
+    <span>Барнаул, ул. Учебная, 12</span>
+    <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+    <a href="mailto:hello@portal.example">hello@portal.example</a>
+  </footer>
+</body>
+</html>
